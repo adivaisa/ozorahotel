@@ -1,0 +1,539 @@
+
+   *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box
+}
+
+#wrapper {
+  position: relative;
+  max-width: 990Px;
+  margin: 0 auto;
+  padding-top: 3px; /* spasi atas */
+  background-color: #a6d7e6;
+}
+
+.swiper {
+  width: 961px;
+  height: 469px;  
+  margin-top: 20px;
+}
+
+.texthotel {  
+  position: relative;
+  margin-top: -300px;
+  z-index: 5;
+  color: #fff;
+  margin-left: 30px;
+}
+
+.swiper-slide img {
+  width: 961px;
+  height: 469px;
+  object-fit: cover;
+  border: 5px solid white; 
+}      
+
+.mySwiper {
+  --swiper-navigation-color: white;  /* tombol prev & next*/
+  --swiper-pagination-color: white;  /* pagination */
+}
+
+#text-top {
+  position: absolute;
+  top: -1px;
+  z-index: 5;
+  width: 200px;
+  }
+
+.menu ul {
+    display: flex;
+    gap: 0.3%;
+    justify-content: center;
+    margin: 300px;
+}
+
+.menu {
+  /* position: relative; */
+  background-image: url(images/download.png);
+  /* height: 260px; */
+  max-width: 990px;
+  height: 469px;
+  display: inline-block;
+  transition: transform 0.2s ease, filter 0.2s ease;
+   margin-left: 265px;
+}
+
+.menu img {
+  transition: transform 0.2s ease;
+}
+
+.menu img:hover {
+  transform: scale(1.1);
+}
+
+.menu ul li {
+    list-style: none;
+}
+
+.famili {
+  margin: auto;
+  max-width: 990px;
+  text-align: center;
+  min-height: 260px;
+  background-image: url(images/download.png);
+}
+
+.swiper.swiper-center{
+    width: unset;
+}
+
+.section2 {
+  max-width: 990px;
+  margin: auto;
+  padding: 50px 0;
+  background-color: #a6d7e6;
+}
+
+/* .swiper-center .swiper-slide img{
+    width: 398px;
+    height: 298px;
+    transform: scale(0.9);
+}  */
+
+.swiper-center .swiper-slide {
+  height: 450px;
+  background: #fff;
+  padding: 20px;  
+  box-shadow: 10px 10px #6ba7b9
+}
+
+.swiper-center .swiper-slide .text {
+  margin-top: 10px;
+  font-size: 15px;
+  text-align: justify;  /* bikin justify */
+}
+
+.swiper-center .swiper-slide img {
+ width: 400px;
+ height: 298px;
+}
+
+.swiper-center .swiper-slide{
+  width: 445px !important; 
+ }
+
+.coupon1 {
+  margin: auto;
+  max-width: 990px;
+  min-height: 260px;
+  background-color: #a6d7e6;
+}
+
+.coupon1 a:hover {
+  opacity: 0.5;
+}
+
+.coupon1 ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.coupon1 ul li {
+  list-style: none;
+}
+
+.coupon1 img {
+  display: block;
+}
+
+.coupontext1 {
+  font-size: 12px;
+ margin: -80px;
+ margin-left: 50px;
+}
+
+.mamapapa {
+ padding-left: 265px;
+ margin: auto;
+ padding-top: 50px;
+ max-width: 990px;
+ padding: 0; 
+ background-color: #f6f6db;
+}
+
+.kolase {
+  background-color: #f6f6db;
+  margin: auto;
+  max-width: 990px;
+  margin-top: 85px;
+}
+
+.fotokolase {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #ffc4c8; 
+  padding: 40px;
+  width: 433px;
+  border-radius: 15px;
+  margin: 10px;
+}
+
+.kolase1 {
+  width: 368px; 
+  height: auto;
+}
+
+.kolase-bawah {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.kolase2, .kolase3 {
+  width: calc(50% - 7.5px); 
+  height: auto;
+}
+
+.textbackground {
+  display: flex;
+  gap: 25px;             
+  justify-content: center; 
+  align-items: center;  
+  margin-top: -100px;    
+  padding-right: 60px;  
+  box-shadow: #ff6b81 ; 
+}
+
+.text2 {
+  background: #ffc4c8;
+  border: solid 10px white; 
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;  
+  max-width: 430px;  
+  height: 160px;       
+  padding: 20px;
+  color: white;
+  font-size: 17px;
+  text-align: justify;
+  position: relative;
+  order: 2; 
+}
+
+.coupon2  {
+  margin-left: 525px; 
+  margin-top: -150px;
+}
+
+.coupon2 .coupontext2 {
+  background-color: white;
+  width: 155px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  color: #ff6b81;
+  margin-top: -75px;
+  margin-left: 140px; 
+  position: relative;
+}
+
+.coupon2 .coupontext2:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.end {          
+  max-width: 990px;      
+  height: 50px;
+  background-color: #ffc4c8;
+  margin: 500px auto;   
+}
+
+
+.flowers {
+  transform: scale(0.7); 
+  margin-left: -100px; 
+  margin-top: -760px;
+}
+
+.hiasan {
+  transform: scale(0.2); 
+  display: flex;
+  gap: 3200px;
+  justify-content: center;
+  margin-top: -600px;
+  z-index: 6;
+}
+
+.header3 {
+ position: relative;
+ margin: 300px;
+ margin-top: -475px;
+
+}
+
+.section4 {
+  background-image: url("images/rumput.jpg");
+  background-size: cover;       
+  background-repeat: no-repeat;
+  background-position: center;  
+  width: 990px;                  
+  min-height: 1500px;          
+  position: relative;         
+  margin: auto;
+  margin-top: -500px;
+}
+
+.swiper-center2 {
+  max-width: 900px;
+  height: 500px;
+  margin-top: -200px;
+}
+
+.swiper-center2 .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.swiper-center2 .swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+
+.swiper-center2 .swiper-slide img {
+  width: 500px;
+  height: 237px;
+  display: block;
+  transform: none;
+  transition: none;
+  margin-top: 10px;
+  border: none; 
+  margin-top: 215px;
+}
+
+.textcamp{
+  position:relative;
+  margin-top: -425px;
+  margin-left: 120px;
+  text-align: justify;  
+  background-color: #faed8c;
+  z-index: 5;
+  padding: 30px;
+  border-radius: 19px;
+  width: 746px;
+}
+
+.coupon3 {
+ position: relative;
+ margin: 300px;
+ margin-top: 400px;
+ z-index: 5;
+}
+
+.bgkayu {
+  position: relative;  
+  top: 240px;          
+  left: 60px;          
+  transform: scale(1.1); 
+  z-index: 0;    
+}
+
+
+.buttonkayu img,
+.buttonkayudua img {
+  display: inline block;
+   transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.buttonkayu img:hover,
+.buttonkayudua img:hover {
+  transform: scale(1.2);
+}
+
+.coupon3 ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.coupon3 ul li {
+  list-style: none;
+}
+
+.buttonkayu {
+  position: relative; 
+  z-index: 5;        
+  margin-top: -500px;
+  left: 850px;        
+}
+
+.buttonkayudua {
+  position: relative; 
+  z-index: 5; 
+  margin-top: -65px;
+  margin-left: 450px;
+}
+
+.hiasan2 {
+  transform: scale(0.2); 
+  display: flex;
+  gap: 3200px;
+  justify-content: center;
+}
+
+.pembatas {
+  width: 100%;
+  margin-top: -90px;
+  z-index: 5;
+  margin-left: 265px;
+  background-color: #F3F4E6;
+  max-width: 990px;
+}
+
+.section5 {
+  max-width: 990px;
+  margin: auto;
+  margin-top: -150px;
+  background-color: #F3F4E6;
+}
+
+#wrapper3 {
+  position: relative;
+  margin: 100px auto;
+  height: 800px;
+  padding: 50px;
+}
+
+.mySwiper3 {
+  margin-top: 40px;
+}
+
+.mySwiper3 .swiper-slide {
+ margin-top: 127px;
+ margin-left: 65px;
+}
+
+.swiper-slide3 {
+  width: 100px;
+}
+
+.swiper-slide3 img {
+  width: 25%; 
+  height: 39%;
+  display: block;
+}
+
+.textmakanan {
+  position: relative;
+  top: -700px;
+  right: -400px;
+
+  width: 450px;
+  padding: 20px;
+  background:#fff;
+  border-radius:30px;
+  border:5px solid orange;
+}
+
+.textmakanan2 {
+  position: relative;
+  top: -700px;      
+  right: -400px;
+
+  width: 500px;
+  padding: 30px;
+
+  background-image: url(images/textareabiru_13-removebg-preview.png);
+  background-size: cover;     
+  background-repeat: no-repeat;
+  color: white;
+}
+
+.restoran {
+ margin-left: -20px;
+ margin-top: -500px;
+}
+
+.isabelle {
+  position: absolute;
+   transform: scale(0.2); 
+   margin-top: -1200px;
+   right: 200px;
+   z-index: 5;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+
+.isabelle:hover {
+  transform: scale(0.30);
+}
+
+.pager {
+   margin-top: -500px;
+   margin-left: 1px;
+}
+
+.lastsection {
+   background-color: #F3F4E6;
+   max-width: 990px;
+   margin: auto;
+}
+
+.bgkupon {
+   margin-top: 50px;
+   margin-left: 90px;
+}
+
+.textcoupon {
+   margin-top: -220px;
+   margin-left: 230px;
+}
+
+.kuponpita {
+  margin-top: 5px;
+  margin-left: 340px;
+  display: inline-block;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.kuponpita:hover {
+  transform: scale(1.1);
+}
+
+.ana {
+   margin-top: 50px;
+   margin-left: 120px;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.ana:hover {
+  transform: scale(1.1);
+}
+
+.jal {
+   margin-top: -85px;
+   margin-left: 535px;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.jal:hover {
+  transform: scale(1.1);
+}
+
+.last {
+   margin-top: 50px;
+   margin-left: 1px;
+}
+
+.pohon {
+  position: absolute;
+   transform: scale(0.4); 
+   margin-top: -355px;
+   right: 150px;
+   z-index: 5;
+}
